@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DashCity - Início</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://kit.fontawesome.com/a2e0e6f4a0.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="img/x-icon" href="img/icone.png">
+</head>
+<body>
+
+  <header>
+    <div class="logo">DASHCITY</div>
+    <nav>
+      <a href="dashInicio.html">Início</a>
+      <a href="dashNoticias.html">Notícias</a>
+      <a href="dashComercio.html">Social</a>
+      <a href="dashUrgencias.html">Urgências</a>
+    </nav>
+  </header>
+
+  <section class="welcome-section">
+    <div class="welcome-message">
+      <h1>Bem-vindo!</h1>
+    </div>
+  </section>
+
+  <main>
+    <h2 class="section-title">Veja Mativuna</h2>
+
+    <!-- Clima -->
+    <section class="dashboard-section clima">
+      <div class="section-header">
+        <i class="fas fa-cloud-sun icon"></i>
+        <h3>Clima</h3>
+      </div>
+      <div class="data-container small">
+        <canvas id="chartClima"></canvas>
+        <div class="info">
+          <p><strong>Hoje:</strong> Parcialmente nublado, 26°C</p>
+          <p><strong>Amanhã:</strong> Possibilidade de chuva, 22°C</p>
+          <p><strong>Tendência:</strong> Temperaturas amenas durante a semana</p>
+        </div>
+      </div>
+      <div class="indicator">
+        <p>Umidade Média: <span>65%</span></p>
+        <div class="progress-bar blue"><div style="width: 65%;"></div></div>
+      </div>
+    </section>
+
+    <!-- Transporte Público -->
+    <section class="dashboard-section transporte">
+      <div class="section-header">
+        <i class="fas fa-bus icon"></i>
+        <h3>Transporte Público</h3>
+      </div>
+      <div class="data-container small">
+        <canvas id="chartTransporte"></canvas>
+        <div class="info">
+          <p><strong>Linhas disponíveis:</strong> 12</p>
+          <p><strong>Status:</strong> Operando normalmente</p>
+          <p><strong>Observação:</strong> Linhas 305 e 412 com leve atraso</p>
+        </div>
+      </div>
+      <div class="indicator">
+        <p>Operação Normal: <span>80%</span></p>
+        <div class="progress-bar green"><div style="width: 80%;"></div></div>
+      </div>
+    </section>
+
+    <!-- Trânsito -->
+    <section class="dashboard-section transito">
+      <div class="section-header">
+        <i class="fas fa-car-side icon"></i>
+        <h3>Trânsito</h3>
+      </div>
+      <div class="data-container small">
+        <canvas id="chartTransito"></canvas>
+        <div class="info">
+          <p><strong>Intensidade atual:</strong> Moderada</p>
+          <p><strong>Pontos críticos:</strong> Av. Central e Rua das Flores</p>
+          <p><strong>Tendência:</strong> Trânsito melhora após as 19h</p>
+        </div>
+      </div>
+      <div class="indicator">
+        <p>Fluidez Atual: <span>60%</span></p>
+        <div class="progress-bar orange"><div style="width: 60%;"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 DashCity - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
+
